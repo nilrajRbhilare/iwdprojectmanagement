@@ -1,0 +1,32 @@
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background-color: #f5f7fa;
+}
+
+/* Make sections full viewport height if needed */
+section {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  padding: 60px 20px;
+}
+
+/* Make navbar sticky */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
